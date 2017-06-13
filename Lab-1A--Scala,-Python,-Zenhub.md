@@ -19,5 +19,5 @@ The program written is used to tag the parts of speech for a given text.<br>
 Output of the above program<br><br>
 
 <div align="center">
-<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%201-%20Project%20Management%20and%20NLP/1A/Documentation/scalaop.JPG" height=500px  ><br><br></div>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%201-%20Project%20Management%20and%20NLP/1A/Documentation/scalaop.JPG" height=300px  ><br><br></div>
 
