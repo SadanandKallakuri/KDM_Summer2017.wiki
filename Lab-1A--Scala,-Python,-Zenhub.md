@@ -15,7 +15,7 @@ I have added natural language processing (nlp) libraries to the build.sbt file f
 <h3><b>POS tagging using stanford corenlp library</b></h3><br>
 The program written is used to tag the parts of speech for a given text.<br>
 <div align="center">
-<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%201-%20Project%20Management%20and%20NLP/1A/Documentation/scalaprog.JPG" height=300px width=500px ><br><br></div>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%201-%20Project%20Management%20and%20NLP/1A/Documentation/scalaprog.JPG" height=500px  ><br><br></div>
 
 
 
