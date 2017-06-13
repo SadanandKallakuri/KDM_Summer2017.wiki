@@ -11,4 +11,4 @@ SBT is an open source build tool for Scala and Java projects, similar to Java's 
 <h3><b>Adding stanford corenlp library to the project </b></h3><br>
 I have added natural language processing (nlp) libraries to the build.sbt file for pos tagging of the given text.<br>
 <div align="center">
-<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%201-%20Project%20Management%20and%20NLP/1A/Documentation/Libscala.JPG" height=500px ><br><br></div>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%201-%20Project%20Management%20and%20NLP/1A/Documentation/Libscala.JPG" height=300px ><br><br></div>
