@@ -49,7 +49,7 @@ Clone it to local machine. b. In the repository push your projects (scala and py
 Create ZenHub Tool Account.
 a. Create a board, 3 iterations, at least 5 tasks and show the analytics graph. b. Add some useful information about your project from analytics graph to Wiki Page.<br>
 <h2><b><u>Milestone Creation</u></b><br><br>
-<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%201-%20Project%20Management%20and%20NLP/1A/Documentation/mile.JPGg" width=650/><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%201-%20Project%20Management%20and%20NLP/1A/Documentation/mile.JPG" width=650/><br>
 <h2><b><u>Board</u></b><br><br>
 
 Each Milestone is created with Start Date and End Date.
@@ -59,7 +59,7 @@ Also each task is given a Story Point i.e. an estimate which is used measure the
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%201-%20Project%20Management%20and%20NLP/1A/Documentation/board.JPG"  width=650/><br><br>
 <h2><b><u>Issues</u></b><br>
 
-<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%201-%20Project%20Management%20and%20NLP/1A/Documentation/issues.JPGg" width=650/><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%201-%20Project%20Management%20and%20NLP/1A/Documentation/issues.JPG" width=650/><br>
 <h2><b><u>Burndown Chart</u></b><br>
 
 For each milestone burndown chart is generated which represents the work that is left verses time based on number of issues and its Story Points.<br><br>
