@@ -5,8 +5,8 @@
     Class id : 9<br></i>
 <hr><br>
 <h2><b><u>Task 1</u></b></h2>
-<b>1. Generate the following NLP tasks for the following sentence manually.<br><br><b>
-<b>a. The dog saw John in the park.</b><br><br>
+<b>1. Generate the following NLP tasks for the following sentence manually.<br><br></b>
+<b>a. The dog saw John in the park.</b><br>
 <b>i)Part-of-speech (POS) tagger.</b><br>
 The:DT, dog:NN, saw:VBD, John:NNP, in:IN, the:DT, park:NN, .:.<br>
 <b>ii) Named entity recognizer (NER).</b><br>
@@ -21,5 +21,5 @@ None<br>
 <b>iii) Co-reference resolution system</b><br>
 The little bear--->trout.<br><br>
 <hr>
-<b>2. Create a NLP project for the following tasks using CoreNLP<br><br><b>
+<b>2. Create a NLP project for the following tasks using CoreNLP<br><br></b>
 
