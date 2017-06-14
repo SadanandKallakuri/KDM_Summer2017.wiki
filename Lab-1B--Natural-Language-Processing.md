@@ -15,8 +15,9 @@ John- PERSON.<BR>
 Dog--->John in the park<br><br>
 <b>b. The little bear saw the fine fat trout in the rocky brook.</b><br><br>
 <b>i)Part-of-speech (POS) tagger.</b><br>
-The:DT, little:JJ, bear:NN, saw:VBD, the:DT, fine:JJ, fat:JJ, trout:NNS, in:IN, the:DT, rocky:JJ, brook:NN, .:.
+The:DT, little:JJ, bear:NN, saw:VBD, the:DT, fine:JJ, fat:JJ, trout:NNS, in:IN, the:DT, rocky:JJ, brook:NN, .:.<br>
 <b>ii) Named entity recognizer (NER).</b><br>
 None<br>
 <b>iii) Co-reference resolution system</b><br>
-The little bear--->trout.<br>
+The little bear--->trout.<br><br>
+
