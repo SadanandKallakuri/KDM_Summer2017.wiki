@@ -54,5 +54,5 @@ The output screens for all this operation is shown below.<br><br>
  <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%201-%20Project%20Management%20and%20NLP/1B/Documentation/sentop.JPG" width=650/><br><br>
 <hr>
 <h2><b><u>Task 3</u></b></h2>
-<b>2. Create a simple question answering system as an extension of the dataset and tasks done in  Task 2<br><br></b>
+<b>2. Create a simple question answering system as an extension of the dataset and tasks done in  Task 2.<br><br></b>
 
