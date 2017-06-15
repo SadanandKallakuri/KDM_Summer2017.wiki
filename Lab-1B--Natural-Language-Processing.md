@@ -63,12 +63,12 @@ Code snippets<br><br>
 
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%201-%20Project%20Management%20and%20NLP/1B/Documentation/code2.JPG" width=650/><br>
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%201-%20Project%20Management%20and%20NLP/1B/Documentation/code3.JPG" width=650/><br>
-<h3><b><u>Question1-How many??</u></b><br><br>
+<h3><b><u>Question1-How many organizations listed in the dataset??</u></b><br><br>
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%201-%20Project%20Management%20and%20NLP/1B/Documentation/que1.JPG" width=650/><br>
-<h3><b><u>Question2-What are??</u></b><br><br>
+<h3><b><u>Question2-What are locations mentioned in the dataset??</u></b><br><br>
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%201-%20Project%20Management%20and%20NLP/1B/Documentation/que2.JPG" width=650/>
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%201-%20Project%20Management%20and%20NLP/1B/Documentation/que22.JPG" width=650/>
-<h3><b><u>Question3-Which are??</u></b><br><br>
+<h3><b><u>Question3-Which are the miscellaneous items listed in the dataset??</u></b><br><br>
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%201-%20Project%20Management%20and%20NLP/1B/Documentation/que3.JPG" width=650/><br>
 
 
