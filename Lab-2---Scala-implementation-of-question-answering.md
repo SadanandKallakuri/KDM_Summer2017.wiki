@@ -11,7 +11,11 @@ Generate the output (changes or transformations in the data) manually when the f
 
 The dog saw John in the park.<br>The little bear saw the fine fat trout in the rocky brook.<br>
 <h2><b><u>Task 2</u></b><br>
+a)Map vs Flat Map.<br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%202/Documentation/mapvs%20flatmap.PNG" width=650/><br><br>
+<h3><b><u>Groupby Starting letter using Map Reduce</u></b><br>
 
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%202/Documentation/mapreduce.PNG" width=650/><br><br>
 Write a simple spark program to read a dataset and group each word by the starting letter of its lemmatized word (in this exercise, we assume case-not-sensitive).<br>
 <h3><b><u>Spark Transformation And Actions</u></b><br>
 
