@@ -18,8 +18,24 @@ Write a simple spark program to read a dataset and group each word by the starti
 <b>Transformations</b>  create new RDD from existing RDD like map, reduceByKey and filter we just saw. Transformations are executed on demand. That means they are computed lazily. We will see lazy evaluations more in details in next part.<br>
 <b>Actions</b>  return final results of RDD computations. Actions triggers execution using lineage graph to load the data into original RDD, carry out all intermediate transformations and return final results to Driver program or write it out to file system.<br>
 <h3><b><u>Dataset</u></b><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%202/Documentation/dataset.JPG" width=650/><br><br>
+Below code snippet shows the java code, which takes the input file from scala and performs lemmatization of each word in the text and returns the lemmatized words to scala.
+ <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%202/Documentation/javagroup.JPG" width=650/><br><br>
+<h3><b><u>Groupby Starting Letter</u></b><br><br>
+The below scala class read the data set,pass the input to the java class,take the returned lemmatized words and performs group by starting letter using map function.<br>
+Code snip<br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%202/Documentation/scalagroup.JPG" width=650/><br><br>
+<h3><b><u>Output showing words grouped by Starting Letter</u></b><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%202/Documentation/outgroup.JPG" width=650/><br><br>
+<h2><b><u>Task 3</u></b><br>
+Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.<br><br>
+<h3><b><u>Dataset</u></b><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%202/Documentation/dataset1.JPG" width=650/><br><br>
 
-
-
-
-
+<h3><b><u>Main Class(Scala Class)</u></b><br><br>
+The given class takes the input performs NER as map and passes to the java functions which performs comparsion and stores save as lists.<br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%202/Documentation/scalaqa.JPG" width=650/><br><br>
+<h3><b><u>Transformations and Actions</u></b><br><br>
+Below are the transformations used<br><br>
+val b = data1.toLocalIterator.mkString.split(" ").map(f=>(f,Lemma.NER(f).toString))<br><br>
+val person= b.groupBy(_._2)<br><br>
