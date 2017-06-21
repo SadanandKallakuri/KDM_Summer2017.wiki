@@ -37,5 +37,23 @@ The given class takes the input performs NER as map and passes to the java funct
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%202/Documentation/scalaqa.JPG" width=650/><br><br>
 <h3><b><u>Transformations and Actions</u></b><br><br>
 Below are the transformations used<br><br>
-val b = data1.toLocalIterator.mkString.split(" ").map(f=>(f,Lemma.NER(f).toString))<br><br>
-val person= b.groupBy(_._2)<br><br>
+1) val b = data1.toLocalIterator.mkString.split(" ").map(f=>(f,Lemma.NER(f).toString))<br><br>
+2) val person= b.groupBy(_._2)<br><br>
+Below are the actions used<br><br>
+1) val data1 = sc.textFile("data/input.txt")<br><br>
+2) val v=b.take(4)<br><br>
+The given dataset is compared with NER and based on the category they are saved in a string array.Also the pos is performed on the question asked by the user and the answer is produced accordingly.<br><br>
+Code Snippets:<br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%202/Documentation/qa1.jpg" width=650/><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%202/Documentation/pos1.jpg" width=650/><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%202/Documentation/pos2.jpg" width=650/><br><br>
+<h3><b><u>Question1-How many organizations listed in the dataset??</u></b><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%202/Documentation/que1.JPG" width=650/><br>
+<h3><b><u>Question2-What are locations mentioned in the dataset??</u></b><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%202/Documentation/que2.JPG" width=650/>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%202/Documentation/que22.JPG" width=650/>
+<h3><b><u>Question3-Which are the miscellaneous items listed in the dataset??</u></b><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%202/Documentation/que3.JPG" width=650/><br>
+
+
+
