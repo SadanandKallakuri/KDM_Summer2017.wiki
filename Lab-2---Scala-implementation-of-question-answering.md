@@ -30,7 +30,7 @@ Code snip<br><br>
 <h2><b><u>Task 3</u></b><br>
 Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.<br><br>
 <h3><b><u>Dataset</u></b><br><br>
-<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%202/Documentation/dataset1.JPG" width=650/><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%202/Documentation/dataset1.jpg" width=650/><br><br>
 
 <h3><b><u>Main Class(Scala Class)</u></b><br><br>
 The given class takes the input performs NER as map and passes to the java functions which performs comparsion and stores save as lists.<br><br>
