@@ -1,4 +1,4 @@
-<h1 align="center"><b>Lab Assignment 1B</b></h1>
+<h1 align="center"><b>Lab Assignment 2</b></h1>
 <hr>
 
 <i> Name : Sadanand Kallakuri<br>
