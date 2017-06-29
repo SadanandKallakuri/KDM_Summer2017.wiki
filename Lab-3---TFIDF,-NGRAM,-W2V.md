@@ -53,7 +53,7 @@ Here the datset is lemmatized and then passed to TFIDF and W2V.<br>
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%203-%20TFIDF-%20NGRAM-%20W2V/documentation/lemmawv.JPG" width=650/><br><br>
 <h3><b><u>W2Vec Lemmatized TFIDF Words</u></b><br><br>
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%203-%20TFIDF-%20NGRAM-%20W2V/documentation/lwvout.JPG" width=650/><br><br>
-<img src="https://github.com/nikky4222/Knowledge-Discovery-Management-Summer-2017/blob/master/Lab3-TFIDF-NGRAM-W2VEC/Documentation/lemmw2vec1.PNG" width=650/><br>
+
 <h3><b><u>Ngram</u></b><br>
 
 In the fields of computational linguistics and probability, an n-gram is a contiguous sequence of n items from a given sequence of text or speech. The items can be phonemes, syllables, letters, words or base pairs according to the application. The n-grams typically are collected from a text or speech corpus. When the items are words, n-grams may also be called shingles<br>
