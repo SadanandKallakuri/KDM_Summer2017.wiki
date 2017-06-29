@@ -4,7 +4,7 @@
 <i> Name : Sadanand Kallakuri<br>
     Class id : 9<br></i>
 <hr><br>
-<h2><b><u>Task 1</u></b><br>
+<h3><b><u>Task 1</u></b><br></h3>
 Generate the output (changes or transformations in the data) manually when the following tasks are applied on the input text. Show your output in details.<br><br>
 
 <b>a. Find out the top TF-IDF words for the above input.<br><br></b>
@@ -18,8 +18,8 @@ Generate the output (changes or transformations in the data) manually when the f
 (The,1.11456),(dog,2.32188)(a,1.11231)(saw,1.33980)(John,2.65122),(started,1.22135),
 (fat,1.44305),(little,2.51115),(fine,1.23170),(park,1.32285),(caught,1.23625),(fish,1.87210)
 ,(the,1.11240),(in,2.15233),(bear,1.23130),(chasing,2.00028),(trout,2.12375),
-,(rocky,2.99230),(brook,1.25332)
-Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2<br><br>
+,(rocky,2.99230),(brook,1.25332)<br>
+<h3><b>Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)</h3><u><br><br>
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%203-%20TFIDF-%20NGRAM-%20W2V/documentation/mp1.JPG" width=650/><br><br>
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%203-%20TFIDF-%20NGRAM-%20W2V/documentation/mp2.JPG" width=650/><br><br>
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%203-%20TFIDF-%20NGRAM-%20W2V/documentation/mp3.JPG" width=650/><br><br>
