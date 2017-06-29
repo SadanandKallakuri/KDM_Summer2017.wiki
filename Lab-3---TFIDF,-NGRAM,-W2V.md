@@ -5,16 +5,16 @@
     Class id : 9<br></i>
 <hr><br>
 <h3><b><u>Task 1</u></b><br></h3>
-<h3><b>Generate the output (changes or transformations in the data) manually when the following tasks are applied on the input text. Show your output in details.</h3></b><br><br>
+<h3><b>Generate the output (changes or transformations in the data) manually when the following tasks are applied on the input text. Show your output in details.</h3></b><br>
 
-<h><b>a. Find out the top TF-IDF words for the above input.<br><br></b></h3>
-(The,1.32456)(in,2.15233)(a,2.11231)(John.,2.45122),(started,1.22135),(fat,1.44305),(saw,1.98980),(fine,1.23170),(fish,1.87210)(park,1.32285),(caught,1.23625),(little,2.51115),(The,1.52320),(the,1.11240),(bear,1.23130),(chasing,2.00028),(trout,2.12375),(John,1.22220),(dog,1.32188),(rocky,2.99230),(brook,1.25332)<br><br>
-<h3><b>b.Find out the top TF-IDF words for the lemmatized input.<br><br></b></h3>
+<h3><b>a. Find out the top TF-IDF words for the above input.<br></b></h3>
+(The,1.32456)(in,2.15233)(a,2.11231)(John.,2.45122),(started,1.22135),(fat,1.44305),(saw,1.98980),(fine,1.23170),(fish,1.87210)(park,1.32285),(caught,1.23625),(little,2.51115),(The,1.52320),(the,1.11240),(bear,1.23130),(chasing,2.00028),(trout,2.12375),(John,1.22220),(dog,1.32188),(rocky,2.99230),(brook,1.25332)<br>
+<h3><b>b.Find out the top TF-IDF words for the lemmatized input.<br></b></h3>
 (dog,1.32128),(see,1.94980),(The,1.12456),(a,1.11231),(John.,1.45122),(start,2.22135),
 (fat,1.48305),(fine,1.31270),(fish,1.85210),(park,1.32285),(in,2.15233),
 (catch,1.23625),(bear,1.23130),(little,2.51115),(the,1.11240),(chase,2.00028),(trout,2.12375)
-,(John,1.22220),(rocky,2.99230),(brook,1.25332)<br><br>
-<h3><b>c.Find out the top TF-IDF words for the n-gram based input.<br><br></b></h3>
+,(John,1.22220),(rocky,2.99230),(brook,1.25332)<br>
+<h3><b>c.Find out the top TF-IDF words for the n-gram based input.<br></b></h3>
 (The,1.11456),(dog,2.32188)(a,1.11231)(saw,1.33980)(John,2.65122),(started,1.22135),
 (fat,1.44305),(little,2.51115),(fine,1.23170),(park,1.32285),(caught,1.23625),(fish,1.87210)
 ,(the,1.11240),(in,2.15233),(bear,1.23130),(chasing,2.00028),(trout,2.12375),
