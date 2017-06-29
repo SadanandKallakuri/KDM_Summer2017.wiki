@@ -43,7 +43,7 @@ A dataset has been chosen, in which the highest frequency words have been foundu
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%203-%20TFIDF-%20NGRAM-%20W2V/documentation/wv.JPG" width=650/><br><br>
 <h3><b><u>Synonyms found by W2Vec</u></b><br><br>
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%203-%20TFIDF-%20NGRAM-%20W2V/documentation/wvout.JPG" width=650/><br><br>
-<h3><b><u>With Lemmatization</u></b><br><br>
+<h3><b><u>With Lemmatization</u></b><br><br></h3>
 Here the datset is lemmatized and then passed to TFIDF and W2V.<br>
 <h3><b><u>TFIDf After Lemmatizing the dataset</u></b><br><br>
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%203-%20TFIDF-%20NGRAM-%20W2V/documentation/lemma.JPG" width=650/><br><br>
@@ -68,26 +68,26 @@ While performing the set of tasks with NLP, without NLP,NGRAM, it is observed th
 When we used NLP, the model was not able to find synonyms for the word priests.<br>
 
 <h3><b><u>With Lemmatization</u></b><br></h3>
-Here, we were able to find synonyms for priest but failed to retrieve synonyms for chief as above screenshots indicated.<br><br>
->
+Here, we were able to find synonyms for priest but failed to retrieve synonyms for chief as above screenshots indicated.<br>
+
 <h3><b><u>With NGRAM(n=2)</u></b><br></h3>
-When n=2 is considered , the system was unable to retrieve any synonyms satisfactorily.<br><br>
+When n=2 is considered , the system was unable to retrieve any synonyms satisfactorily.<br>
 
 <h2><b><u> Task 3</u></b><br>
 <h3><b><u> Question Answering system</u></b><br>
 
 Based on the given dataset a simple QA system is built which answers the questions using NLP operations,TF-IDF,Ngram,W2Vec.<br>
-<h3><b><u> Question1</u></b><br>
+<h3><b><u> Question1</u></b><br></h3>
 
 The first question displays the trending words in the given dataset.<br>
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%203-%20TFIDF-%20NGRAM-%20W2V/documentation/ques1.png" width=650/><br><br>
 <h3><b><u>Answer</u></b><br><br>
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%203-%20TFIDF-%20NGRAM-%20W2V/documentation/ques1.1.png" width=650/><br><br>
-<h3><b><u>Question2 & Answer</u></b><br><br>
+<h3><b><u>Question2</u></b><br><br>
 
 The given question answer the missing word to a given part of the word using ngram approach.<br><br>
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%203-%20TFIDF-%20NGRAM-%20W2V/documentation/ques2.2.png" width=650/><br><br>
-<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%203-%20TFIDF-%20NGRAM-%20W2V/documentation/ques2.ong" width=650/><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%203-%20TFIDF-%20NGRAM-%20W2V/documentation/ques2.png" width=650/><br><br>
 
 
 
