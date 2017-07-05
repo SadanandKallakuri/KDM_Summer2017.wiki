@@ -68,7 +68,8 @@ Here, LDA is performed on the given dataset by performing lemmatization at first
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/ldatfidf2.PNG" width=650/><br>
 <h3><b>Output</b><br><br>
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/ldatfidfout.PNG" width=650/><br>
-
+<h3><b>Observations:</b><br><br>
+On performing just the TF instead of TFIDF, it has been observed that some of the categories in the given topic are scattered among different groups.It looks similar to kmeans clustering where we can get better result based on the chosen k-size and the number of iterations. It has been observed that the results obtained are best when LDA is performed on the dataset after Lemmatization being performed and stopwords been detected.<br>
 
 
 
@@ -91,7 +92,8 @@ In the first question, it asks the user to give a object and then also asks for 
 In the second question, we find the synonyms for a user given word from our dataset using WordNet.<br><br>
 <h3><b>Code:</b><br></h3>
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/qa2.JPG" width=650/><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/qa22.JPG" width=650/><br><br>
 <h3><b>Output:</b><br></h3>
-<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/qa22.PNG" width=650/><br><br>
+
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/wordnetqa(sadanand).PNG" width=650/><br><br>
 
