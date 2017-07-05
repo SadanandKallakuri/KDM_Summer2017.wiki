@@ -24,7 +24,7 @@ HttpGet httpGetRequest = new HttpGet("http://conceptnet5.media.mit.edu/data/5.4/
 <h3><b>Code:</b><br></h3>
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/conc.JPG" width=650/><br><br>
 <h3><b>Output:</b><br></h3>
-<img src=https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/concop.JPG" width=650/><br><br><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/concop.JPG" width=650/><br><br>
 <h3><b><u>c.Extract Synonyms using WordNet</u></b><br></h3>
 <h3><b>WordNet:</b><br></h3>
 WordNet® is a large lexical database of English. Nouns, verbs, adjectives and adverbs are grouped into sets of cognitive synonyms (synsets), each expressing a distinct concept. Synsets are interlinked by means of conceptual-semantic and lexical relations. The resulting network of meaningfully related words and concepts can be navigated with the browser.<br>
@@ -33,6 +33,49 @@ Here we are passing the whole dataset(i.e "a.txt" in this case)to WordNet, and a
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/word.JPG" width=650/><br><br>
 <h3><b>Output:</b><br></h3>
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/wordop.JPG" width=650/><br><br>
+<h3><b><u>What is LDA?</u></b><br>
+
+In natural language processing, latent Dirichlet allocation (LDA) is a generative statistical model that allows sets of observations to be explained by unobserved groups that explain why some parts of the data are similar.<br>
+<h3><b>LDA-->TF</b><br>
+
+Here the LDA is performed on the given dataset.<br>
+<h3><b>Code</b><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/lda-tf1.PNG" width=650/><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/lda-tf2.PNG" width=650/><br>
+<h3><b>Output</b><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/lda_tf%20output.PNG" width=650/><br>
+<h3><b>LDA-->NLP</b><br>
+
+Here the LDA is performed on the chosen dataset after performing Lemmatization using NLP core operations.<br>
+<h3><b>Code</b><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/lda-nlp1.PNG" width=650/><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/lda-nlp2.PNG" width=650/><br>
+<h3><b>Output</b><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/lda_nlp_output.PNG" width=650/><br>
+<h3><b>LDA-->NLP-->Stopwords</b><br>
+
+Here, LDA is performed on the given dataset by performing lemmatization using NLP,then detecting the stop wordsand then performing tf.<br>
+<h3><b>Code</b><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/lda-nlp-stop1.PNG" width=650/><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/lda-nlp-stop2.PNG" width=650/><br>
+<h3><b>Output</b><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/lda_nlp_stop_output.PNG" width=650/><br>
+<h3><b>LDA-->NLP-->Stopword-->LDA</b><br>
+
+Here, LDA is performed on the given dataset by performing lemmatization at first using NLP,then deteting stop words and finally performing the tfidf.<br>
+<h3><b>Code</b><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/ldatfidf1.PNG" width=650/><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/ldatfidf2.PNG" width=650/><br>
+<h3><b>Output</b><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/ldatfidfout.PNG" width=650/><br>
+
+
+
+
+
+
+
+
 <h3><b><u>Create a simple question answering system as an extension of the dataset and tasks done in (1).Continuation from Tutorial 3.</u></b><br></h3>
 Based on the given dataset a simple QA system is built which answers the questions using NLP operations,TF-IDF,WordNet,ConceptNet, OpenIE.<br>
 <h3><b><u> Question1</u></b><br></h3>
