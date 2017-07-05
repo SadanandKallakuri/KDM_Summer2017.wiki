@@ -68,7 +68,8 @@ Here, LDA is performed on the given dataset by performing lemmatization at first
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/ldatfidf2.PNG" width=650/><br>
 <h3><b>Output</b><br><br>
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%204-%20WordNet-%20ConceptNet5-%20OpenIE-%20LDA/Documentation/ldatfidfout.PNG" width=650/><br>
-<h3><b>Observations:</b><br><br>
+<h3><b>Observations:</b><br></h3>
+
 On performing just the TF instead of TFIDF, it has been observed that some of the categories in the given topic are scattered among different groups.It looks similar to kmeans clustering where we can get better result based on the chosen k-size and the number of iterations. It has been observed that the results obtained are best when LDA is performed on the dataset after Lemmatization being performed and stopwords been detected.<br>
 
 
