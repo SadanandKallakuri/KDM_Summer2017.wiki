@@ -70,7 +70,7 @@ Here we are choosing our dataset, on that we are calculating term frequency and 
 <h3><b>a)Choose your dataset</b><br></h3>
 The news dataset and Yahoo dataset has been chosen for this assignment.<br>
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%205-%20Machine%20Learning(Clustering%20and%20Classification%20)/Documentation/news.JPG" width=650/><br><br>
-<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%205-%20Machine%20Learning(Clustering%20and%20Classification%20)/Documentation/yahoo.JPG" width=650/><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%205-%20Machine%20Learning(Clustering%20and%20Classification%20)/Documentation/yahoo.PNG" width=650/><br><br>
 <h3><b>b)Conduct  and compare K-Means vs LDA</b><br></h3>
 <h3><b>K-Means:</b><br></h3>
 k-means clustering is a method of vector quantization, originally from signal processing, that is popular for cluster analysis in data mining. k-means clustering aims to partition n observations into k clusters in which each observation belongs to the cluster with the nearest mean, serving as a prototype of the cluster. This results in a partitioning of the data space into Voronoi cells.<br>
