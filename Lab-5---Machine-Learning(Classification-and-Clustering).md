@@ -9,7 +9,7 @@
 <h3><b>a)Choose your dataset</b><br></h3>
 The news dataset and the Yahoo health has been chosen for this assignment.<br>
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%205-%20Machine%20Learning(Clustering%20and%20Classification%20)/Documentation/news.JPG" width=650/><br><br>
-<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%205-%20Machine%20Learning(Clustering%20and%20Classification%20)/Documentation/yahoo.JPG" width=650/><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%205-%20Machine%20Learning(Clustering%20and%20Classification%20)/Documentation/yahoo.PNG" width=650/><br><br>
 <h3><b>b)Conduct  and compare K-Means vs LDA</b><br></h3>
 <h3><b>K-Means:</b><br></h3>
 k-means clustering is a method of vector quantization, originally from signal processing, that is popular for cluster analysis in data mining. k-means clustering aims to partition n observations into k clusters in which each observation belongs to the cluster with the nearest mean, serving as a prototype of the cluster. This results in a partitioning of the data space into Voronoi cells.<br>
@@ -125,7 +125,7 @@ Here we are choosing our dataset then performing CoreNLP operations on that we a
 <img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%205-%20Machine%20Learning(Clustering%20and%20Classification%20)/Documentation/dttf.JPG" width=650/><br><br>
 <h3><b>c)FV3: Data => TFIDF  => Feature Vector</b><br></h3>
 Here we are choosing our dataset, on that we are calculating term frequency and inverse document frequency to extract the feature vectors.<br><br>
-<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%205-%20Machine%20Learning(Clustering%20and%20Classification%20)/Documentation/dtn.JPG" width=650/><br><br>
+<img src="https://github.com/SadanandKallakuri/KDM_Summer2017/blob/master/Lab%20Assignment%205-%20Machine%20Learning(Clustering%20and%20Classification%20)/Documentation/dt.JPG" width=650/><br><br>
 <h3><b>NaiveBayes Vs RandomForest Vs DecisionTree</b><br></h3>
 Decision Tree Easy to interpret and explain. They easily handle feature interactions and they’re non-parametric, so you don’t have to worry about outliers or whether the data is linearly separable (e.g., decision trees easily take care of cases where you have class A at the low end of some feature x, class B in the mid-range of feature x, and A again at the high end). One disadvantage is that they don’t support online learning, so you have to rebuild your tree when new examples come on. Another disadvantage is that they easily overfit, but that’s where ensemble methods like random forests (or boosted trees) come in.<br>
 Random Forest The random forest starts with a standard machine learning technique called a “decision tree” which, in ensemble terms, corresponds to our weak learner. In a decision tree, an input is entered at the top and as it traverses down the tree the data gets bucketed into smaller and smaller sets. For details see here, The random forest (see figure below) takes this notion to the next level by combining trees with the notion of an ensemble.<br>
