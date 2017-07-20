@@ -7,7 +7,7 @@
 <b><u>Task 1</u></b><br></h2><br>
 
 Complete the family Ontology as explained in tutorial in the following manner.<br>
-<h2><b><u>What is Protega?</u></b><br></h2><br>
+<h2><b><u>Protege</u></b><br></h2><br>
 
 A free, open-source ontology editor and framework for building intelligent systems
 Protégé is supported by a strong community of academic, government, and corporate users, who use Protégé to build knowledge-based solutions in areas as diverse as biomedicine, e-commerce, and organizational modeling.<br>
